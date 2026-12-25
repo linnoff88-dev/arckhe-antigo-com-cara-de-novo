@@ -3,12 +3,15 @@ document.documentElement.lang = { pt: 'pt-BR', en: 'en', es: 'es' }[L];
 document.querySelectorAll('[data-t]').forEach(e => e.textContent = T[e.dataset.t]);
 document.querySelectorAll('[data-l]').forEach(e => e.classList.toggle('on', e.dataset.l === L));
 document.querySelectorAll('[data-guia]').forEach(e => e.href = '../guia/' + (L === 'pt' ? '' : L + '/'));
+document.title = T.aba + ' · ' + T.nome; $('meta[name=description]').content = T.lead;
+document.querySelectorAll('[data-lado]').forEach(e => e.textContent = T.lados[e.dataset.lado] + (e.dataset.b[1] === '+' ? ' +' : ' −'));
+document.querySelectorAll('[data-marca] small').forEach((e, i) => e.textContent = T.nomes[i]);
 const CODIGO = { PROXIMA: '0x000000D2', ANTERIOR: '0x000000D3' }, SIMB = { PROXIMA: '⏭', ANTERIOR: '⏮' };
 const E = { e: 22, d: 23, vento: 4, vol: 12, mus: 1, etapa: 0, re: false, marca: null, log: [], conhece: {} };
 const msg = (t, c = '') => { $('#msg').textContent = t; $('#msg').className = 'msg ' + c; };
 const pronto = () => E.conhece.PROXIMA && E.conhece.ANTERIOR;
 function pinta() {
-  const g = n => n.toFixed(1) + '°';
+  const g = n => n.toFixed(1).replace('.', L === 'en' ? '.' : ',') + '°';
   $('#a-e').textContent = $('#n-e').textContent = g(E.e); $('#a-d').textContent = $('#n-d').textContent = g(E.d);
   $('#a-v').textContent = '▮'.repeat(E.vento) + '▯'.repeat(8 - E.vento); $('#n-v').textContent = E.vento; $('#n-barra').style.setProperty('--v', E.vento / 8 * 100 + '%');
   $('#a-txt').textContent = T.conectado; $('#n-mus').textContent = `♪ ${T.musica} ${E.mus}`; $('#n-vol').textContent = '🔊 ' + E.vol;

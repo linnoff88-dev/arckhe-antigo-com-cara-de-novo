@@ -489,6 +489,9 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 /* só as peças deste guia */
 .marcao .nm{font-size:clamp(1.9rem,4.4vw,3.1rem)}
 .questao .q-img{max-width:620px;margin:18px 0}
+#importantes h2{margin-bottom:28px}
+@media(max-width:640px){.tabela-wrap:has(.empilha){background:none}.tabela-wrap:has(.empilha)::before{display:none}}
+@media(max-width:640px){#custos tbody tr:first-child{display:block!important}#custos th,#custos td{white-space:normal;overflow-wrap:anywhere;max-width:100%}}
 .parte .tabela-wrap{margin:18px 0}
 </style>
 </head>
@@ -521,7 +524,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <a class="btn ghost" href="../bancada/">Treinar no painel simulado</a>
 </div>
 <ul class="fatos">
-<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis, e você não precisa programar.</span></li>
+<li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Grátis, e você não precisa programar. Use um computador com o Codex ou o Claude Code, as IAs que programam por você.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>O aparelho precisa ter cartão, pendrive ou outro jeito de copiar os arquivos.</span></li>
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>O kit foi testado num aparelho simulado, não num carro de verdade.</span></li>
 </ul>
@@ -617,6 +620,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <ol class="faz">
 <li><div><h5>Você faz</h5><p>Com o aparelho desligado, tire o cartão ou o pendrive e ligue no computador.</p></div><div><h5>Aparece</h5><p>A pasta do cartão, com os arquivos do aparelho.</p></div><div><h5>Se der errado</h5><p>Não tem cartão? Veja se há uma entrada USB ou uma opção de atualizar. Se não houver, pare na parte 2.</p></div></li>
 <li><div><h5>Você pede à IA</h5><p>“Copie o cartão com o kit e confira a cópia. Não mude nada nele.”</p></div><div><h5>Aparece</h5><p><code>Cópia feita e conferida: 6 arquivos, 1,3 MB.</code></p></div><div><h5>Se der errado</h5><p>Se ela parar dizendo que um arquivo saiu diferente, o cartão pode estar com defeito. Não use essa cópia.</p></div></li>
+<li><div><h5>Você testa a volta</h5><p>“Mostre o que voltaria ao original. Só grave no cartão com o meu sim.”</p></div><div><h5>Aparece</h5><p><code>Nada para devolver: os arquivos originais já estão no cartão.</code></p></div><div><h5>Se der errado</h5><p>Se ele listar arquivos, algo já mudou no cartão. Descubra o quê antes de seguir.</p></div></li>
 </ol>
 <div class="quiz"><h4>Confira se ficou claro</h4>
 <p>Rita copiou o cartão arrastando a pasta para o computador. Ela pode começar a mudar?</p>
@@ -690,6 +694,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="ops"><button type="button" data-q="A peça precisa de um programa na central. Sem isso, o dinheiro pode ir embora.">Comprar o adaptador assim mesmo</button><button type="button" data-q="ok|Certo. Descobrir isso com um teste grátis é o motivo de começar pequeno.">Entender por que não abriu, antes de gastar</button><button type="button" data-q="Isso tira a sua saída de emergência.">Trocar o programa original pelo novo</button></div>
 <p class="dito" aria-live="polite"></p></div>
 <div class="fundo"><h4>Mais fundo</h4>
+<details><summary>É fácil criar um programa para Windows CE?</summary><p>Nem sempre. O sistema é antigo, e a IA precisa achar ferramentas da época para montar o programa. Pode não dar certo. O treino do kit não cobre esta etapa: o programa do cartão de mentira não abre em aparelho nenhum.</p></details>
 <details><summary>Isso funciona em qualquer carro?</summary><p>Não. Depende da central, do sistema, do cartão e da peça. Este caso foi num Hyundai Grandeur, vendido no Brasil como Azera, com uma central coreana. A do seu carro pode ser outra.</p></details>
 <details><summary>E se o celular é Android?</summary><p>A função parecida se chama Android Auto. A mesma pergunta vale: o adaptador acrescenta a função ou só tira o fio?</p></details>
 </div>
@@ -753,7 +758,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="faca-cab"><p class="kicker">Como fazer</p>
 <h4 class="faca-t">Tela nova, com tudo o que a antiga fazia</h4></div>
 <ol class="faz">
-<li><div><h5>Você pede à IA</h5><p>“Liste tudo o que a tela antiga mostra. Depois redesenhe sem tirar nada e confira o tamanho das imagens.”</p></div><div><h5>Aparece</h5><p><code>As 3 imagens novas cabem no lugar das antigas.</code></p></div><div><h5>Se der errado</h5><p><code>ERRO … tamanho 800x90, era 800x72</code>: peça a mesma imagem no tamanho certo.</p></div></li>
+<li><div><h5>Você pede à IA</h5><p>“Liste tudo o que a tela antiga mostra. Depois redesenhe sem tirar nada e confira o tamanho das imagens.”</p></div><div><h5>Aparece</h5><p><code>As 3 imagens novas cabem no lugar das antigas.</code></p></div><div><h5>Se der errado</h5><p><code>ERRO … tamanho 800x90, era 800x72</code>: peça a mesma imagem no tamanho certo. No treino, esse erro aparece de propósito.</p></div></li>
 <li><div><h5>Você testa</h5><p>Com o carro parado: temperatura, vento, volume, farol aceso e ré.</p></div><div><h5>Aparece</h5><p>A câmera de ré entra na hora e a tela volta depois.</p></div><div><h5>Se der errado</h5><p>Se a câmera de ré demorar ou não entrar, devolva o original antes de sair.</p></div></li>
 </ol>
 <div class="quiz"><h4>Confira se ficou claro</h4>
@@ -807,7 +812,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <tr><th>Sistemas antigos de empresa</th><td data-c="O que dá para oferecer">tela nova sobre o programa que já funciona</td><td data-c="Cuidado">testar com o velho e o novo juntos</td></tr>
 <tr><th>Eletrônicos fora de linha</th><td data-c="O que dá para oferecer">mais anos de uso</td><td data-c="Cuidado">bateria velha e peça sem reposição</td></tr>
 </tbody></table></div>
-<p class="analogia"><b>Como no dia a dia:</b> é a costureira que ajusta a roupa boa que já não serve. Ela mede antes de dizer o preço. O kit traz a ficha de vistoria.</p>
+<p class="analogia"><b>Como no dia a dia:</b> é a costureira que ajusta a roupa boa que já não serve. Ela mede antes de dizer o preço. O kit traz a <a href="https://github.com/inematds/antigo-com-cara-de-novo/blob/main/VISTORIA.md" target="_blank" rel="noopener">ficha de vistoria</a>.</p>
 </div>
 </div></section>
 
@@ -818,15 +823,14 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <div class="tres-c">
 <div class="bloco"><h3>🧠 IA por assinatura</h3><p class="mut">Lê o raio-x, escreve o programa e redesenha a tela. Gasta o limite do seu plano.</p></div>
 <div class="bloco"><h3>⚙️ Programa na sua máquina</h3><p class="mut">Cópia, raio-x, botões, conferência das telas e volta ao original. Sem internet e sem gastar IA.</p></div>
-<div class="bloco"><h3>🔌 API de serviço</h3><p class="mut">Nenhuma. O kit não chama serviço pago.</p></div>
+<div class="bloco"><h3>🔌 API de serviço</h3><p class="mut">Nenhuma. API é o serviço de um site cobrado por uso, e o kit não chama nenhum.</p></div>
 </div>
-<table class="tabela">
-<tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr>
-<tr><td>Copiar, conferir e devolver</td><td>⚙️ Programa</td><td>nada</td><td>não usa modelo</td></tr>
-<tr><td>Raio-x, botões e telas</td><td>⚙️ Programa</td><td>nada</td><td>não usa modelo</td></tr>
-<tr><td>Criar o programa novo e o visual</td><td>🧠 Codex ou Claude Code</td><td>limite do seu plano</td><td>na sessão que você abriu</td></tr>
-<tr><td>Testar no aparelho</td><td>🙋 Você</td><td>a peça, se precisar</td><td>não usa modelo</td></tr>
-</table>
+<div class="tabela-wrap"><table class="tabela empilha"><thead><tr><th>Etapa</th><th>Quem faz</th><th>O que gasta</th><th>Onde se troca o modelo</th></tr></thead><tbody>
+<tr><th>Copiar, conferir e devolver</th><td data-c="Quem faz">⚙️ Programa</td><td data-c="O que gasta">nada</td><td data-c="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><th>Raio-x, botões e telas</th><td data-c="Quem faz">⚙️ Programa</td><td data-c="O que gasta">nada</td><td data-c="Onde se troca o modelo">não usa modelo</td></tr>
+<tr><th>Criar o programa novo e o visual</th><td data-c="Quem faz">🧠 Codex ou Claude Code</td><td data-c="O que gasta">limite do seu plano</td><td data-c="Onde se troca o modelo">na sessão que você abriu</td></tr>
+<tr><th>Testar no aparelho</th><td data-c="Quem faz">🙋 Você</td><td data-c="O que gasta">a peça, se precisar</td><td data-c="Onde se troca o modelo">não usa modelo</td></tr>
+</tbody></table></div>
 </div></section>
 
 <section id="precisa"><div class="wrap">
@@ -848,7 +852,7 @@ body{--cor:var(--amb-t);--corf:var(--fill)}
 <section id="kit"><div class="wrap">
 <p class="kicker">O que vem no kit</p>
 <h2>Tudo o que você recebe, em uma lista</h2>
-<p class="sub">Este kit serve para você modernizar um aparelho antigo com a ajuda da IA, sem perder o original. Para isso, você recebe tudo o que está na lista abaixo. É grátis e fica numa pasta só. Os resultados saem em português.</p>
+<p class="sub">Este kit serve para você modernizar um aparelho antigo com a ajuda da IA, sem perder o original. Para isso, você recebe as peças abaixo. É grátis e fica numa pasta só. Os resultados saem em português.</p>
 <div class="duas">
 <div class="bloco"><h3>Um programa que faz 7 coisas</h3><ul class="lista sim">
 <li><div><strong>Copiar e conferir</strong><span>guarda o cartão e prova que a cópia está igual.</span></div></li>
