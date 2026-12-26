@@ -1,6 +1,6 @@
 # Antigo com Cara de Novo: modernize um aparelho antigo com a IA
 
-[![Antigo com Cara de Novo: um carro de 15 anos ganhou CarPlay com a ajuda da IA](guia/assets/banner.jpg)](https://inematds.github.io/antigo-com-cara-de-novo/guia/)
+[![Antigo com Cara de Novo: um carro de 15 anos ganhou CarPlay com a ajuda da IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Você tem um aparelho que ainda funciona, mas parou no tempo. Este kit gratuito 
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/antigo-com-cara-de-novo/guia/** · Painel simulado: **https://inematds.github.io/antigo-com-cara-de-novo/bancada/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/guia/** · Painel simulado: **https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/** · Construir do zero: **[PLAYBOOK.md](PLAYBOOK.md)**
 
 ## Peça para a sua IA fazer com você
 
 ```
-Leia o repositório https://github.com/inematds/antigo-com-cara-de-novo (README e antigo.py). Me explique em linguagem simples o que o kit faz e o que ele não faz. Não instale nada antes do meu sim.
+Leia o repositório https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo (README e antigo.py). Me explique em linguagem simples o que o kit faz e o que ele não faz. Não instale nada antes do meu sim.
 Depois do meu sim:
 1. Baixe o kit nesta pasta, rode os testes e crie o aparelho de mentira com o comando exemplo. Me mostre a cópia, o raio-x, os botões e as telas, um por vez.
 2. Me pergunte qual é o meu aparelho, o que ele controla e se é meu. Se controlar algo que possa machucar alguém, pare e me explique por quê.
@@ -47,7 +47,7 @@ Este kit serve para você modernizar um aparelho antigo com a ajuda da IA, sem p
 
 **E o que vem junto:**
 
-- **[Painel simulado](https://inematds.github.io/antigo-com-cara-de-novo/bancada/)**: a tela antiga, a nova, o botão que falha e a câmera de ré, mais o teste “dá no meu aparelho?”.
+- **[Painel simulado](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/)**: a tela antiga, a nova, o botão que falha e a câmera de ré, mais o teste “dá no meu aparelho?”.
 - **[Ficha de vistoria](VISTORIA.md)**: para quem quer oferecer como serviço.
 - **[Playbook](PLAYBOOK.md)**: como construir tudo do zero.
 - **[12 testes automáticos](testes/)** do programa.
@@ -59,7 +59,7 @@ Este kit serve para você modernizar um aparelho antigo com a ajuda da IA, sem p
 Python 3.9 ou mais novo, sem dependências. Testado em Linux com Python 3.12 (25/12/2026); Mac e Windows não foram testados.
 
 ```bash
-git clone https://github.com/inematds/antigo-com-cara-de-novo
+git clone https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo
 cd antigo-com-cara-de-novo
 python3 -m unittest discover -s testes
 
@@ -86,7 +86,7 @@ python3 antigo.py pedido --aparelho "central do carro, 2011" --quero "mapa do ce
 
 ## O processo, do início ao fim
 
-1. 🧠 **Você** responde às quatro perguntas do [painel simulado](https://inematds.github.io/antigo-com-cara-de-novo/bancada/) e decide se dá para seguir.
+1. 🧠 **Você** responde às quatro perguntas do [painel simulado](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/) e decide se dá para seguir.
 2. ⚙️ `antigo.py copiar` e `conferir` guardam o original.
 3. ⚙️ `antigo.py raiox` diz o que há dentro. 🧠 Você tira o que tem dado seu.
 4. ⚙️ `antigo.py pedido` escreve o pedido. 🤖 A IA cria o menor teste.
@@ -99,6 +99,6 @@ python3 antigo.py pedido --aparelho "central do carro, 2011" --quero "mapa do ce
 
 Só tela, música, mapa e arquivos. Nada de freio, direção, airbag, motor, pressão, calor ou aparelho médico. Teste com o carro parado e a câmera de ré funcionando. CarPlay é marca da Apple, Windows é marca da Microsoft; este projeto não tem ligação com elas nem com fabricantes de carros ou adaptadores.
 
-## Mais no INEMA.CLUB
+## Mais no ARCKHÉ AI
 
-Conteúdo aberto e gratuito em [inema.club](https://inema.club). Licença: veja [LICENSE](LICENSE).
+Conteúdo aberto e gratuito em [arckhe](https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo). Licença: veja [LICENSE](LICENSE).

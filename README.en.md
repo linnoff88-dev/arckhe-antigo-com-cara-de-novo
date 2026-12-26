@@ -1,6 +1,6 @@
 # Antigo com Cara de Novo ("old with a new look"): modernize an old device with AI
 
-[![Antigo com Cara de Novo: a 15-year-old car got CarPlay with the help of AI](guia/assets/banner-en.jpg)](https://inematds.github.io/antigo-com-cara-de-novo/guia/en/)
+[![Antigo com Cara de Novo: a 15-year-old car got CarPlay with the help of AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ You have a device that still works but is stuck in the past. This free kit helps
 
 ## 📖 User guide
 
-Full guide: **https://inematds.github.io/antigo-com-cara-de-novo/guia/en/** · Simulated dashboard: **https://inematds.github.io/antigo-com-cara-de-novo/bancada/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
+Full guide: **https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/guia/en/** · Simulated dashboard: **https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/?l=en** · Build it from scratch: **[PLAYBOOK.en.md](PLAYBOOK.en.md)**
 
 ## Ask your AI to do it with you
 
 ```
-Read the repository https://github.com/inematds/antigo-com-cara-de-novo (README and antigo.py). Explain to me in plain language what the kit does and what it doesn't do. Don't install anything before I say yes.
+Read the repository https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo (README and antigo.py). Explain to me in plain language what the kit does and what it doesn't do. Don't install anything before I say yes.
 After I say yes:
 1. Download the kit into this folder, run the tests and create the pretend device with the exemplo command. Show me the copy, the X-ray, the buttons and the screens, one at a time.
 2. Ask me what my device is, what it controls and whether it's mine. If it controls something that could hurt someone, stop and explain why.
@@ -47,7 +47,7 @@ This kit is for modernizing an old device with the help of AI, without losing th
 
 **And what comes with it:**
 
-- **[Simulated dashboard](https://inematds.github.io/antigo-com-cara-de-novo/bancada/?l=en)**: the old screen, the new one, the button that fails and the backup camera, plus the "will it work on my device?" test.
+- **[Simulated dashboard](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/?l=en)**: the old screen, the new one, the button that fails and the backup camera, plus the "will it work on my device?" test.
 - **[Inspection sheet](VISTORIA.en.md)**: for anyone who wants to offer this as a service.
 - **[Playbook](PLAYBOOK.en.md)**: how to build everything from scratch.
 - **[12 automated tests](testes/)** for the program.
@@ -59,7 +59,7 @@ This kit is for modernizing an old device with the help of AI, without losing th
 Python 3.9 or newer, no dependencies. Tested on Linux with Python 3.12 (December 25, 2026); Mac and Windows have not been tested.
 
 ```bash
-git clone https://github.com/inematds/antigo-com-cara-de-novo
+git clone https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo
 cd antigo-com-cara-de-novo
 python3 -m unittest discover -s testes
 
@@ -86,7 +86,7 @@ python3 antigo.py pedido --aparelho "car head unit, 2011" --quero "phone map on 
 
 ## The process, from start to finish
 
-1. 🧠 **You** answer the four questions in the [simulated dashboard](https://inematds.github.io/antigo-com-cara-de-novo/bancada/?l=en) and decide whether it makes sense to go ahead.
+1. 🧠 **You** answer the four questions in the [simulated dashboard](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/?l=en) and decide whether it makes sense to go ahead.
 2. ⚙️ `antigo.py copiar` and `conferir` preserve the original.
 3. ⚙️ `antigo.py raiox` tells you what's inside. 🧠 You remove anything that contains your personal data.
 4. ⚙️ `antigo.py pedido` writes the prompt. 🤖 The AI creates the smallest test.
@@ -99,6 +99,6 @@ python3 antigo.py pedido --aparelho "car head unit, 2011" --quero "phone map on 
 
 Only screens, music, maps and files. Nothing involving brakes, steering, airbags, engines, pressure, heat or medical devices. Test with the car parked and the backup camera working. CarPlay is a trademark of Apple, Windows is a trademark of Microsoft; this project is not affiliated with them or with any car or adapter manufacturers.
 
-## More at INEMA.CLUB
+## More at ARCKHÉ AI
 
-Free and open content at [inema.club](https://inema.club). License: see [LICENSE](LICENSE).
+Free and open content at [arckhe](https://arckhe). License: see [LICENSE](LICENSE).

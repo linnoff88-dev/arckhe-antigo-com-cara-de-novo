@@ -1,6 +1,6 @@
 # Antigo com Cara de Novo: moderniza un aparato antiguo con la IA
 
-[![Antigo com Cara de Novo: un auto de 15 años recibió CarPlay con la ayuda de la IA](guia/assets/banner-es.jpg)](https://inematds.github.io/antigo-com-cara-de-novo/guia/es/)
+[![Antigo com Cara de Novo: un auto de 15 años recibió CarPlay con la ayuda de la IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,12 +10,12 @@ Tienes un aparato que todavía funciona, pero se quedó en el tiempo. Antigo com
 
 ## 📖 Guía de uso
 
-Guía completa: **https://inematds.github.io/antigo-com-cara-de-novo/guia/es/** · Tablero simulado: **https://inematds.github.io/antigo-com-cara-de-novo/bancada/?l=es** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
+Guía completa: **https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/guia/es/** · Tablero simulado: **https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/?l=es** · Construir desde cero: **[PLAYBOOK.es.md](PLAYBOOK.es.md)**
 
 ## Pídele a tu IA que lo haga contigo
 
 ```
-Lee el repositorio https://github.com/inematds/antigo-com-cara-de-novo (README y antigo.py). Explícame en lenguaje sencillo qué hace el kit y qué no hace. No instales nada antes de mi sí.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo (README y antigo.py). Explícame en lenguaje sencillo qué hace el kit y qué no hace. No instales nada antes de mi sí.
 Después de mi sí:
 1. Descarga el kit en esta carpeta, ejecuta las pruebas y crea el aparato de mentira con el comando exemplo. Muéstrame la copia, la radiografía, los botones y las pantallas, uno a la vez.
 2. Pregúntame cuál es mi aparato, qué controla y si es mío. Si controla algo que pueda lastimar a alguien, detente y explícame por qué.
@@ -47,7 +47,7 @@ Este kit sirve para que modernices un aparato antiguo con la ayuda de la IA, sin
 
 **Y lo que viene junto:**
 
-- **[Tablero simulado](https://inematds.github.io/antigo-com-cara-de-novo/bancada/?l=es)**: la pantalla antigua, la nueva, el botón que falla y la cámara de reversa, más la prueba “¿funciona en mi aparato?”.
+- **[Tablero simulado](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/?l=es)**: la pantalla antigua, la nueva, el botón que falla y la cámara de reversa, más la prueba “¿funciona en mi aparato?”.
 - **[Ficha de inspección](VISTORIA.es.md)**: para quien quiere ofrecerlo como servicio.
 - **[Playbook](PLAYBOOK.es.md)**: cómo construir todo desde cero.
 - **[12 pruebas automáticas](testes/)** del programa.
@@ -59,7 +59,7 @@ Este kit sirve para que modernices un aparato antiguo con la ayuda de la IA, sin
 Python 3.9 o más reciente, sin dependencias. Probado en Linux con Python 3.12 (25/12/2026); Mac y Windows no se probaron.
 
 ```bash
-git clone https://github.com/inematds/antigo-com-cara-de-novo
+git clone https://github.com/linnoff88-dev/arckhe-antigo-com-cara-de-novo
 cd antigo-com-cara-de-novo
 python3 -m unittest discover -s testes
 
@@ -86,7 +86,7 @@ python3 antigo.py pedido --aparelho "central multimedia del auto, 2011" --quero 
 
 ## El proceso, de principio a fin
 
-1. 🧠 **Tú** respondes las cuatro preguntas del [tablero simulado](https://inematds.github.io/antigo-com-cara-de-novo/bancada/?l=es) y decides si se puede seguir.
+1. 🧠 **Tú** respondes las cuatro preguntas del [tablero simulado](https://linnoff88-dev.github.io/arckhe-antigo-com-cara-de-novo/bancada/?l=es) y decides si se puede seguir.
 2. ⚙️ `antigo.py copiar` y `conferir` guardan el original.
 3. ⚙️ `antigo.py raiox` dice qué hay dentro. 🧠 Tú quitas lo que tiene datos tuyos.
 4. ⚙️ `antigo.py pedido` escribe el pedido. 🤖 La IA crea la prueba más pequeña.
@@ -99,6 +99,6 @@ python3 antigo.py pedido --aparelho "central multimedia del auto, 2011" --quero 
 
 Solo pantalla, música, mapa y archivos. Nada de frenos, dirección, airbag, motor, presión, calor o aparatos médicos. Prueba con el auto detenido y la cámara de reversa funcionando. CarPlay es marca de Apple, Windows es marca de Microsoft; este proyecto no tiene relación con ellas ni con fabricantes de autos o adaptadores.
 
-## Más en INEMA.CLUB
+## Más en ARCKHÉ AI
 
-Contenido abierto y gratuito en [inema.club](https://inema.club). Licencia: consulta [LICENSE](LICENSE).
+Contenido abierto y gratuito en [arckhe](https://arckhe). Licencia: consulta [LICENSE](LICENSE).
